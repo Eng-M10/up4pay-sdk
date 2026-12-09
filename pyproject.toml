@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "up4pay-sdk"
+version = "0.2.0"
+description = "Reusable Django app for Up4Pay payments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Django>=4.2.23,<5",
+    "djangorestframework>=3.15.2,<4",
+    "drf-spectacular>=0.27.2,<1",
+    "requests>=2.32,<3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["up4pay", "up4pay.*"]
+namespaces = false
